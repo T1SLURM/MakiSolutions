@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa; /* Fondo gris */
+    color: #333 !important;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    margin-bottom: 20px;
+}
+
+.navbar-brand img {
+    height: 50px;
+}
+
+.jumbotron {
+    background-color: #007bff;
+    color: white;
+    padding: 40px 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 2s;
+}
+
+.jumbotron .btn-primary, .jumbotron .btn-light {
+    background-color: #daa51e;
+    border-color: #0056b3;
+    transition: background-color 0.3s, transform 0.3s; /* Añadida transición para la animación */
+}
+
+.jumbotron .btn-primary:hover, .jumbotron .btn-light:hover {
+    background-color: #f8f9fa;
+    transform: scale(1.1); /* Aumentar el tamaño del botón al hacer hover */
+}
+
+.card {
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.modal-header {
+    background-color: #007bff;
+    color: white;
+}
+
+footer {
+    background-color: #f8f9fa;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+footer .bg-dark {
+    background-color: #007bff !important;
+}
+
+.container > .row > div {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Animaciones para los botones */
+.login-button, .register-button {
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.login-button:hover, .register-button:hover {
+    transform: translateY(-5px);
+    background-color: #f8f9fa;
+}
+
+.alert-floating {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 300px;
+    z-index: 1050; /* Asegúrate de que esté por encima de otros elementos */
+    transition: opacity 2s ease-out; /* Duración del desvanecimiento */
+}
+
+.hidden {
+    opacity: 0;
+}

@@ -1,0 +1,365 @@
+.navbar .dropdown-menu {
+    margin-top: 0;
+    min-width: 10rem;
+}
+.modal-body {
+    max-height: calc(100vh - 210px);
+    overflow-y: auto;
+}
+
+body {
+    background-color: #f8f9fa;
+    font-family: Arial, sans-serif;
+    padding-left: 25px !important;
+    padding-right: 25px !important;
+}
+.navbar {
+    border-bottom: 1px solid #dee2e6;
+    margin-bottom: 20px;
+    /*background-color: rgb(190, 110, 57) !important;*/
+}
+.navbar-brand img {
+    height: 50px;
+}
+
+.container {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.item {
+    padding: 10px; /* Agrega algo de espacio alrededor de los elementos */
+}
+
+.table-responsive {
+    margin-top: 20px;
+}
+
+.form-inline .form-control {
+    width: 200px;
+}
+
+.form-inline .btn {
+    margin-left: 10px;
+}
+
+.bar {
+    background-color: #007bff;
+    height: 30px;
+    margin-bottom: 10px;
+}
+
+.greeting-text {
+    color: white;
+    font-family: 'Arial', sans-serif; /* Use Arial as a default font */
+    font-weight: bold; /* Makes the text bold */
+    font-size: 1.5rem; /* Adjust the size as needed */
+    margin-left: 20px; /* Optional: Adds some spacing to the left */
+}
+
+.carousel-control-prev, .carousel-control-next {
+    width: 5%; /* Ajusta el ancho según sea necesario */
+}
+
+.carousel-control-prev-icon, .carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.5); /* Ajusta el color según sea necesario */
+}
+
+.carousel-inner {
+    position: relative;
+    padding: 0 10%; /* Ajusta el valor para dejar espacio a los controles */
+}
+
+.carousel-control-prev {
+    left: 0;
+    transform: translateX(0); /* Asegúrate de que esté en el borde izquierdo */
+}
+
+.carousel-control-next {
+    right: 0;
+    transform: translateX(0); /* Asegúrate de que esté en el borde derecho */
+}
+
+.carousel-container {
+    padding-bottom: 150px; /* Ajusta el valor según sea necesario */
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-title {
+    margin-right: 15px; /* Ajusta el valor según sea necesario */
+}
+
+.btn-custom:hover {
+    background-color: #45a049; /* Color de fondo cuando se pasa el cursor */
+    transform: scale(1.05); /* Escala el botón ligeramente */
+}
+
+.btn-custom:active {
+    transform: scale(0.95); /* Escala el botón al hacer clic */
+}
+
+.navbar-text-container {
+    padding: 15px 10px;
+    border-radius: 10px;
+    background-color: transparent;
+    height: 40px;
+    width: 191px;
+    display: inline-block;
+    white-space: nowrap;
+    position: relative;
+    overflow: hidden;
+}
+
+.navbar-text {
+    font-size: 1.6rem;
+    font-family: Arial, sans-serif;
+    letter-spacing: 0.8px;
+    color: white;
+    white-space: nowrap;
+    position: absolute;
+    top: 50%;  /* Alinea el texto verticalmente en el centro */
+    left: 100%; /* Comienza fuera del contenedor a la derecha */
+    transform: translateY(-50%); /* Ajuste para centrar verticalmente */
+    animation: scroll 10s linear infinite;
+}
+
+@keyframes scroll {
+    0% {
+        left: 100%; /* Comienza fuera del contenedor */
+    }
+    100% {
+        left: -210%; /* Termina fuera del contenedor a la izquierda */
+    }
+}
+
+.navbar-text:hover {
+    animation: shake 0.6s ease;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    50% { transform: translateX(10px); }
+    75% { transform: translateX(-10px); }
+    100% { transform: translateX(0); }
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center; /* Centra la imagen verticalmente */
+    height: 100%; /* Asegura que el contenedor ocupe el alto completo del div */
+    width: auto; /* Ajusta el ancho del contenedor */
+}
+
+.navbar-brand img {
+    height: 100%; /* La imagen ocupa el 100% del alto del contenedor */
+    width: auto; /* Mantiene la proporción de la imagen */
+    display: block; /* Elimina el espacio debajo de la imagen */
+}
+
+.nav-item{
+    padding-left: 10px;
+    padding-right: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.form-inline, .btn {
+    display: inline-block; /* Mantiene los elementos juntos dentro de cada li */
+}
+
+.navbar-nav {
+    justify-content: center; /* Centra todos los li dentro del ul */
+}
+
+.col-md-3 {
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.row-md-3{
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-control {
+    border-radius: 5px;
+    border: 1px solid #ced4da;
+    width: 100%;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+.btn-block {
+    width: 100%;
+}
+
+/* Clase para agregar la animación de temblor */
+.shake-on-hover {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+/* Aplicar la animación al hacer hover */
+.shake-on-hover:hover {
+    animation: shake 0.6s ease;
+}
+
+.custom-width {
+    width: 300px; /* Puedes ajustar este valor */
+}
+
+.card {
+    transition: transform 0.2s;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.card-body {
+    flex: 1 1 auto; /* Permite que el contenido se expanda para llenar el espacio disponible */
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.position-relative {
+    position: relative;
+}
+
+.help-icon {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.help-icon .fa-info-circle {
+    font-size: 1.5rem;
+}
+
+.help-messages {
+    display: none;
+    position: absolute;
+    top: 100%; /* Muestra el mensaje justo debajo del icono */
+    left: 0; /* Alinea el mensaje con el borde izquierdo del icono */
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    z-index: 100;
+    max-width: 300px;
+    font-size: 0.9rem;
+    white-space: normal;
+    /* Opcional: altura fija para hacer el mensaje cuadrado */
+    width: 300px; /* Ajusta el ancho según sea necesario */
+    height: auto; /* Permite que la altura se ajuste automáticamente según el contenido */
+    box-sizing: border-box; /* Asegura que el padding no aumente el ancho total */
+}
+
+.help-message {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.help-icon:hover .help-messages {
+    display: block;
+}
+
+.star-rating {
+    font-size: 2rem; /* Tamaño de las estrellas */
+    position: relative;
+    display: inline-block;
+}
+
+.stars-outer {
+    display: inline-block;
+    position: relative;
+    font-family: FontAwesome;
+    color: #ccc; /* Color de las estrellas inactivas */
+}
+
+.stars-outer::before {
+    content: "\f005 \f005 \f005 \f005 \f005"; /* Unicode de la estrella de FontAwesome */
+}
+
+.stars-inner {
+    position: absolute;
+    top: 0;
+    left: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    width: 0%; /* Este valor se ajustará según el `value` */
+    color: #f8ce0b; /* Color de las estrellas activas */
+    font-family: FontAwesome;
+}
+
+.stars-inner::before {
+    content: "\f005 \f005 \f005 \f005 \f005"; /* Unicode de la estrella de FontAwesome */
+}
+
+
+
+
+.star-rating {
+    direction: rtl; /* Mantener la dirección normal de izquierda a derecha */
+    display: inline-block;
+    font-size: 2rem;
+}
+
+.star-rating input[type="radio"] {
+    display: none; /* Ocultar los botones de radio */
+}
+
+.star-rating label {
+    color: #ccc; /* Color de las estrellas inactivas */
+    cursor: pointer;
+}
+
+.star-rating input[type="radio"]:checked ~ label {
+    color: #ccc; /* Estrellas a la derecha de la seleccionada */
+}
+
+.star-rating input[type="radio"]:checked + label,
+.star-rating input[type="radio"]:checked + label ~ label {
+    color: #f8ce0b; /* Color de las estrellas seleccionadas */
+}
+
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+    color: #f8ce0b; /* Efecto hover para resaltar las estrellas cuando el usuario pasa el ratón por encima */
+}
+
+
